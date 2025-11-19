@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Data & results (nếu không cần đưa lên GitHub)
+data/
+results/
+
+# VS Code
+.vscode/
+
+# Environment files
+*.env
+
+# Folium output HTML (tùy chọn)
+*.html
